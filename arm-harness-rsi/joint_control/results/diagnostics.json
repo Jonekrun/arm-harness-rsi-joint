@@ -1,0 +1,775 @@
+{
+  "test": {
+    "n": 200,
+    "drafts": {
+      "distinct_commands": 35,
+      "same_offsets_at_both_waypoints": 94,
+      "most_frequent": [
+        {
+          "degrees": [
+            -10,
+            -10,
+            -10,
+            -10
+          ],
+          "count": 47
+        },
+        {
+          "degrees": [
+            -15,
+            -15,
+            -15,
+            -15
+          ],
+          "count": 28
+        },
+        {
+          "degrees": [
+            -31,
+            31,
+            31,
+            31
+          ],
+          "count": 11
+        },
+        {
+          "degrees": [
+            -38,
+            38,
+            38,
+            38
+          ],
+          "count": 11
+        },
+        {
+          "degrees": [
+            -36,
+            36,
+            36,
+            36
+          ],
+          "count": 11
+        }
+      ]
+    },
+    "success_by_version": [
+      35,
+      47,
+      109,
+      132,
+      146,
+      155,
+      155
+    ],
+    "changes": [
+      {
+        "version": 1,
+        "retained": 35,
+        "gained": 12,
+        "lost": 0,
+        "net": 12
+      },
+      {
+        "version": 2,
+        "retained": 47,
+        "gained": 62,
+        "lost": 0,
+        "net": 62
+      },
+      {
+        "version": 3,
+        "retained": 109,
+        "gained": 23,
+        "lost": 0,
+        "net": 23
+      },
+      {
+        "version": 4,
+        "retained": 132,
+        "gained": 14,
+        "lost": 0,
+        "net": 14
+      },
+      {
+        "version": 5,
+        "retained": 143,
+        "gained": 12,
+        "lost": 3,
+        "net": 9
+      },
+      {
+        "version": 6,
+        "retained": 155,
+        "gained": 0,
+        "lost": 0,
+        "net": 0
+      }
+    ],
+    "initial_to_final": {
+      "retained": 32,
+      "gained": 123,
+      "lost": 3,
+      "net": 120
+    }
+  },
+  "fresh": {
+    "n": 200,
+    "drafts": {
+      "distinct_commands": 33,
+      "same_offsets_at_both_waypoints": 86,
+      "most_frequent": [
+        {
+          "degrees": [
+            -10,
+            -10,
+            -10,
+            -10
+          ],
+          "count": 37
+        },
+        {
+          "degrees": [
+            -15,
+            -15,
+            -15,
+            -15
+          ],
+          "count": 25
+        },
+        {
+          "degrees": [
+            -10,
+            -15,
+            -10,
+            -15
+          ],
+          "count": 16
+        },
+        {
+          "degrees": [
+            -36,
+            36,
+            36,
+            36
+          ],
+          "count": 13
+        },
+        {
+          "degrees": [
+            -35,
+            35,
+            35,
+            35
+          ],
+          "count": 13
+        }
+      ]
+    },
+    "success_by_version": [
+      32,
+      47,
+      99,
+      129,
+      144,
+      155,
+      155
+    ],
+    "changes": [
+      {
+        "version": 1,
+        "retained": 32,
+        "gained": 15,
+        "lost": 0,
+        "net": 15
+      },
+      {
+        "version": 2,
+        "retained": 47,
+        "gained": 52,
+        "lost": 0,
+        "net": 52
+      },
+      {
+        "version": 3,
+        "retained": 99,
+        "gained": 30,
+        "lost": 0,
+        "net": 30
+      },
+      {
+        "version": 4,
+        "retained": 129,
+        "gained": 15,
+        "lost": 0,
+        "net": 15
+      },
+      {
+        "version": 5,
+        "retained": 142,
+        "gained": 13,
+        "lost": 2,
+        "net": 11
+      },
+      {
+        "version": 6,
+        "retained": 155,
+        "gained": 0,
+        "lost": 0,
+        "net": 0
+      }
+    ],
+    "initial_to_final": {
+      "retained": 30,
+      "gained": 125,
+      "lost": 2,
+      "net": 123
+    }
+  },
+  "raw_edits": {
+    "distinct_seeds": 37,
+    "all_uses": {
+      "n": 48,
+      "repeated_command": 36,
+      "changed_both_waypoints": 3,
+      "clearance_improved": 3,
+      "directly_repaired": 0
+    },
+    "distinct_requests": {
+      "n": 41,
+      "repeated_command": 30,
+      "changed_both_waypoints": 3,
+      "clearance_improved": 3,
+      "directly_repaired": 0
+    },
+    "edits": [
+      {
+        "version": 1,
+        "seed": 12037,
+        "request_id": "8ad9d6c19fb5ee0bfd27dd19daa8b34cf5e73d3f194e97d0bfcdf9ddff98e1d3",
+        "repeated": false,
+        "changed_both": false,
+        "gap_before_mm": -125.063636,
+        "gap_after_mm": -125.063636,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 1,
+        "seed": 12065,
+        "request_id": "5ed06ae3b36655a86ef6114c1c37f4f9532bc8ac38d8f731cf38e7b596c20b55",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -94.483806,
+        "gap_after_mm": -94.483806,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 1,
+        "seed": 12053,
+        "request_id": "155c18a24f4bedcc877823c2a6204a68164ca3e3c3c2e546a3ffd1dd2a461095",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -56.623175,
+        "gap_after_mm": -56.623175,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 1,
+        "seed": 12109,
+        "request_id": "a3691602150de6f6d7182dff3acf33764e521f04a3c89accf1101c8fe22882b0",
+        "repeated": false,
+        "changed_both": false,
+        "gap_before_mm": -133.811602,
+        "gap_after_mm": -133.811602,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 1,
+        "seed": 12082,
+        "request_id": "308af60eb2ea2ad52a619bb878ded2e898be1e2160fd4b81f17221c0d1e1cc6b",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -131.026331,
+        "gap_after_mm": -131.026331,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 1,
+        "seed": 12002,
+        "request_id": "9acbbc47408d5dabb47f9f0258f649ffc89b8e936a76d74a728fe807892e5322",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -94.090624,
+        "gap_after_mm": -94.090624,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 1,
+        "seed": 12076,
+        "request_id": "114ccfcc68f6f4b844937af70d1e90972a2e2a2f26e0a52be8ae0d510a0884f3",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -123.643582,
+        "gap_after_mm": -123.643582,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 1,
+        "seed": 12005,
+        "request_id": "15ecec0bbd08066bd56264abd137f93bdb1f93861846a14a61a97108172750fa",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -102.182634,
+        "gap_after_mm": -102.182634,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 2,
+        "seed": 12125,
+        "request_id": "069ce05afe08749e622f724a8a114d995f1b317f51756dc664f65f48d91d5fd4",
+        "repeated": false,
+        "changed_both": true,
+        "gap_before_mm": -121.555135,
+        "gap_after_mm": -130.503593,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 2,
+        "seed": 12094,
+        "request_id": "ee802167675925c32357838ee83b83e4c604221c04c3ac96f3845ccf06c54657",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -119.893935,
+        "gap_after_mm": -119.893935,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 2,
+        "seed": 12091,
+        "request_id": "f906edad9c113e2f2995a08a94d4b06f487b4b288d38fd7612f876fbf5b2bc55",
+        "repeated": false,
+        "changed_both": true,
+        "gap_before_mm": -130.526095,
+        "gap_after_mm": -113.978721,
+        "improved": true,
+        "passed": false
+      },
+      {
+        "version": 2,
+        "seed": 12037,
+        "request_id": "8ad9d6c19fb5ee0bfd27dd19daa8b34cf5e73d3f194e97d0bfcdf9ddff98e1d3",
+        "repeated": false,
+        "changed_both": false,
+        "gap_before_mm": -125.063636,
+        "gap_after_mm": -125.063636,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 2,
+        "seed": 12000,
+        "request_id": "8a984aa460b9edec0cda9aab8c4cc73708988bfba62a4864e69a7b79adfedda5",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -110.351196,
+        "gap_after_mm": -110.351196,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 2,
+        "seed": 12064,
+        "request_id": "d7be3748400bf3cc2589877a2d2117514c39d6f5521376b104a664ecadaf7eb4",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -49.887481,
+        "gap_after_mm": -49.887481,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 2,
+        "seed": 12052,
+        "request_id": "7cd27f1392bcbd8d042fa47c8c857bcb40b7f45ddf40d91eaa05940860fb0390",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -108.457727,
+        "gap_after_mm": -108.457727,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 2,
+        "seed": 12071,
+        "request_id": "3c476d3de638259eeb1a2666ef05c574275727852c6a3c4da8e87eda487a0da9",
+        "repeated": false,
+        "changed_both": true,
+        "gap_before_mm": -26.67451,
+        "gap_after_mm": -31.738083,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 3,
+        "seed": 12118,
+        "request_id": "cdf811cf80e009ad7fa5b36b95c7ce45b27e2fb25915a51a81a00198175f094f",
+        "repeated": false,
+        "changed_both": false,
+        "gap_before_mm": -86.771187,
+        "gap_after_mm": -116.045395,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 3,
+        "seed": 12101,
+        "request_id": "e1abd3d0ea691eef5ebefc54ae34d6fd39781c5ac1a10ed35b27ceb4c70fa4de",
+        "repeated": false,
+        "changed_both": false,
+        "gap_before_mm": -127.034632,
+        "gap_after_mm": -138.791258,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 3,
+        "seed": 12099,
+        "request_id": "dec532367acc21ca891cdef57ca6c6cd44a736d32501f5dc17e1072672cc2406",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -23.686157,
+        "gap_after_mm": -23.686157,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 3,
+        "seed": 12053,
+        "request_id": "aea3025607ab4156ee5b45940ba7e8712271a0911860568db4d861e398e69333",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -29.242261,
+        "gap_after_mm": -29.242261,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 3,
+        "seed": 12087,
+        "request_id": "f9a02c100ed2e69eb3403a45c49e9941d12f397392169016438f7b4a2301e30b",
+        "repeated": false,
+        "changed_both": false,
+        "gap_before_mm": -101.890043,
+        "gap_after_mm": -101.890043,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 3,
+        "seed": 12119,
+        "request_id": "c4f0137fe75e090300ae1c044a66462f1161418fe4101a2242500c9e160fc624",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -105.541521,
+        "gap_after_mm": -105.541521,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 3,
+        "seed": 12032,
+        "request_id": "40eb5b72a7deb5169904ada83bbc8cab49d534993b7894584eed5ff3836bcfde",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -124.793576,
+        "gap_after_mm": -124.793576,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 3,
+        "seed": 12004,
+        "request_id": "aa97251f0142459f71ae6cd8644152760d3b82fcb87ba2618d8b0f7ae595e3ec",
+        "repeated": false,
+        "changed_both": false,
+        "gap_before_mm": -62.887769,
+        "gap_after_mm": -67.425011,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 4,
+        "seed": 12119,
+        "request_id": "30de400d01d74d597ac18abd34d3ef11666ba4dbd14e67d8e1cb28aa5c4be558",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -75.27009,
+        "gap_after_mm": -75.27009,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 4,
+        "seed": 12053,
+        "request_id": "56df05615020f1f0bfc34332420786d3fbfcc57183313a5c67b1edd5a54637fa",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -15.588398,
+        "gap_after_mm": -15.588398,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 4,
+        "seed": 12084,
+        "request_id": "3f67551dd2f487149d09c2f8d6ac2645cda31a8d4baca92040ebe3fe62b7ef6a",
+        "repeated": false,
+        "changed_both": false,
+        "gap_before_mm": -49.064377,
+        "gap_after_mm": -44.358516,
+        "improved": true,
+        "passed": false
+      },
+      {
+        "version": 4,
+        "seed": 12010,
+        "request_id": "fcb50b94ef465a00b810779a42740f0958c5ef65e2c983e86ee6d0ff57186c8b",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -50.947696,
+        "gap_after_mm": -50.947696,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 4,
+        "seed": 12104,
+        "request_id": "aa81f855f3f7ad20cb35aae0c69e3f914272fc0e35e38c0757c7b8ba8b2963c7",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -98.009763,
+        "gap_after_mm": -98.009763,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 4,
+        "seed": 12067,
+        "request_id": "a57406222855a166ca4318072a9928f1bb2731463548bdc58d494cafd8b45f80",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -14.33609,
+        "gap_after_mm": -14.33609,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 4,
+        "seed": 12032,
+        "request_id": "f6c6c1552b33f3570faa0033bacd2ac21a310b98e2deb1817901b3ee97cd5e9e",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -31.35128,
+        "gap_after_mm": -31.35128,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 4,
+        "seed": 12001,
+        "request_id": "b9ffa48cdfd34a3e6bc2bad2723c4dbe5eea8c2655e1ce00565388d8ce57f88a",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -91.559899,
+        "gap_after_mm": -91.559899,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 5,
+        "seed": 12054,
+        "request_id": "1a85796302f42e3a492e84bda5fd0fa54c91eab947874a4b1d2a0a82fa7ba1ee",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -27.78544,
+        "gap_after_mm": -27.78544,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 5,
+        "seed": 12019,
+        "request_id": "252fe5c640b4d29569866bfcae57fc77792348ab2f5c4c5dc1ec01ba0ec1f397",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -33.540993,
+        "gap_after_mm": -33.540993,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 5,
+        "seed": 12001,
+        "request_id": "b9ffa48cdfd34a3e6bc2bad2723c4dbe5eea8c2655e1ce00565388d8ce57f88a",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -91.559899,
+        "gap_after_mm": -91.559899,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 5,
+        "seed": 12034,
+        "request_id": "63cafc11f61de1d2343c55bdf173ca2562ed4ff1b435bfe0ad9d223b815fd1d5",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -5.492325,
+        "gap_after_mm": -5.492325,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 5,
+        "seed": 12063,
+        "request_id": "b394377123e046b351700ef6fc5261343ed4ed8d790d1b12c2daa0492824a319",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -22.965709,
+        "gap_after_mm": -22.965709,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 5,
+        "seed": 12012,
+        "request_id": "f678be603c4c5803ded0c1a8ddb6e3c9d66601d688463af8e895833ac9e4d2bc",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -63.323302,
+        "gap_after_mm": -63.323302,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 5,
+        "seed": 12119,
+        "request_id": "30de400d01d74d597ac18abd34d3ef11666ba4dbd14e67d8e1cb28aa5c4be558",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -75.27009,
+        "gap_after_mm": -75.27009,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 5,
+        "seed": 12059,
+        "request_id": "4667d281ab53554598aad5cf5aaa6456b96f4283f6d0c026eb44421f921f0025",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -18.532866,
+        "gap_after_mm": -18.532866,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 6,
+        "seed": 12067,
+        "request_id": "a57406222855a166ca4318072a9928f1bb2731463548bdc58d494cafd8b45f80",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -14.33609,
+        "gap_after_mm": -14.33609,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 6,
+        "seed": 12022,
+        "request_id": "cb42f1babf6a89f0bbe693234bf44943fcf7060a7651a3789b6bb45fa6d58a1d",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -27.842786,
+        "gap_after_mm": -27.842786,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 6,
+        "seed": 12057,
+        "request_id": "91bad170ca801fb9525d130bcbf9ac99ef16639b90ddea3a4ac72bf28be4dd5b",
+        "repeated": false,
+        "changed_both": false,
+        "gap_before_mm": -59.545686,
+        "gap_after_mm": -38.773397,
+        "improved": true,
+        "passed": false
+      },
+      {
+        "version": 6,
+        "seed": 12030,
+        "request_id": "470ae45432f8e6d467d869f3e5828a5f93784d8dc31b1b1e478dc81a2b811e0e",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -25.450871,
+        "gap_after_mm": -25.450871,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 6,
+        "seed": 12054,
+        "request_id": "1a85796302f42e3a492e84bda5fd0fa54c91eab947874a4b1d2a0a82fa7ba1ee",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -27.78544,
+        "gap_after_mm": -27.78544,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 6,
+        "seed": 12034,
+        "request_id": "63cafc11f61de1d2343c55bdf173ca2562ed4ff1b435bfe0ad9d223b815fd1d5",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -5.492325,
+        "gap_after_mm": -5.492325,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 6,
+        "seed": 12119,
+        "request_id": "30de400d01d74d597ac18abd34d3ef11666ba4dbd14e67d8e1cb28aa5c4be558",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -75.27009,
+        "gap_after_mm": -75.27009,
+        "improved": false,
+        "passed": false
+      },
+      {
+        "version": 6,
+        "seed": 12009,
+        "request_id": "51173c1077eb3dd51997e21cd6f3ac867e5cd61dc5ba7054cba6c19622be16b4",
+        "repeated": true,
+        "changed_both": false,
+        "gap_before_mm": -9.599245,
+        "gap_after_mm": -9.599245,
+        "improved": false,
+        "passed": false
+      }
+    ]
+  }
+}

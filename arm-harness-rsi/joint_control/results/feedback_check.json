@@ -1,0 +1,52 @@
+{
+  "diagnostic_means": [
+    0.11686197916666667,
+    -0.7520529163796308
+  ],
+  "groups": [
+    {
+      "split": "test",
+      "n": 200,
+      "original": 155,
+      "replaced": {
+        "time": {
+          "success": 149,
+          "lost": 14,
+          "gained": 8
+        },
+        "gap": {
+          "success": 161,
+          "lost": 4,
+          "gained": 10
+        },
+        "both": {
+          "success": 150,
+          "lost": 16,
+          "gained": 11
+        }
+      }
+    },
+    {
+      "split": "fresh",
+      "n": 200,
+      "original": 155,
+      "replaced": {
+        "time": {
+          "success": 147,
+          "lost": 12,
+          "gained": 4
+        },
+        "gap": {
+          "success": 164,
+          "lost": 5,
+          "gained": 14
+        },
+        "both": {
+          "success": 151,
+          "lost": 13,
+          "gained": 9
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "split": "test",
+  "seed": 11062,
+  "count": 4,
+  "request_id": "ccc3894ecb769814fd334a741a6d63150427bcf127c79f0afe5f716e2c88815f",
+  "action_order": [
+    "shoulder_1",
+    "elbow_1",
+    "shoulder_2",
+    "elbow_2"
+  ],
+  "coordinates": "Offsets in canonical degrees. Tip positions and disks in world metres.",
+  "start_tip": [
+    -1.1175840907250636,
+    -1.420418658342256
+  ],
+  "goal_tip": [
+    0.09932922014107726,
+    -1.344986351676535
+  ],
+  "disks_x_y_radius": [
+    [
+      -0.900454674530834,
+      -1.6027295289068921,
+      0.09267478734961783
+    ],
+    [
+      -0.8059435305924132,
+      -0.7894809204308217,
+      0.10712093754924784
+    ],
+    [
+      -1.327952096709009,
+      -1.1675974260205064,
+      0.10046028136775334
+    ],
+    [
+      -0.3734400216292728,
+      -1.4578395511629831,
+      0.0914043171875203
+    ]
+  ],
+  "frames": 121,
+  "subdivisions": 32,
+  "dense_poses": 3841,
+  "first_passing_version": 4,
+  "display": [
+    null,
+    3,
+    6
+  ],
+  "draft": {
+    "version": null,
+    "slot": 0,
+    "action_deg": [
+      -10,
+      -15,
+      -10,
+      -15
+    ],
+    "success": false,
+    "gap_mm": -120.23889128568932,
+    "worst_tick": 23,
+    "nearest_disk": 4,
+    "nearest_link": 2,
+    "tip_gap_at_worst_tick_mm": 172.82212619606986,
+    "min_tip_gap_mm": -89.46045352124487,
+    "error_mm": 3.947007225821528e-06,
+    "interpolated_gap_mm": -126.30783057670894,
+    "interpolated_tick": 22.75,
+    "interpolated_success": false
+  },
+  "versions": [
+    {
+      "version": 0,
+      "slot": 1,
+      "action_deg": [
+        -6,
+        -36,
+        1,
+        4
+      ],
+      "success": false,
+      "gap_mm": -112.91127592263673,
+      "worst_tick": 20,
+      "nearest_disk": 4,
+      "nearest_link": 2,
+      "tip_gap_at_worst_tick_mm": 208.70950085133748,
+      "min_tip_gap_mm": -108.52088025797904,
+      "error_mm": 4.4712952621386235e-06,
+      "interpolated_gap_mm": -126.03752609716624,
+      "interpolated_tick": 20.46875,
+      "interpolated_success": false
+    },
+    {
+      "version": 1,
+      "slot": 1,
+      "action_deg": [
+        -6,
+        -36,
+        1,
+        4
+      ],
+      "success": false,
+      "gap_mm": -112.91127592263673,
+      "worst_tick": 20,
+      "nearest_disk": 4,
+      "nearest_link": 2,
+      "tip_gap_at_worst_tick_mm": 208.70950085133748,
+      "min_tip_gap_mm": -108.52088025797904,
+      "error_mm": 4.4712952621386235e-06,
+      "interpolated_gap_mm": -126.03752609716624,
+      "interpolated_tick": 20.46875,
+      "interpolated_success": false
+    },
+    {
+      "version": 2,
+      "slot": 6,
+      "action_deg": [
+        18,
+        21,
+        23,
+        0
+      ],
+      "success": false,
+      "gap_mm": -78.3698956852568,
+      "worst_tick": 81,
+      "nearest_disk": 4,
+      "nearest_link": 2,
+      "tip_gap_at_worst_tick_mm": -78.3698956852568,
+      "min_tip_gap_mm": -78.3698956852568,
+      "error_mm": 9.153187824470832e-06,
+      "interpolated_gap_mm": -78.4058714131937,
+      "interpolated_tick": 80.9375,
+      "interpolated_success": false
+    },
+    {
+      "version": 3,
+      "slot": 6,
+      "action_deg": [
+        18,
+        21,
+        23,
+        0
+      ],
+      "success": false,
+      "gap_mm": -78.3698956852568,
+      "worst_tick": 81,
+      "nearest_disk": 4,
+      "nearest_link": 2,
+      "tip_gap_at_worst_tick_mm": -78.3698956852568,
+      "min_tip_gap_mm": -78.3698956852568,
+      "error_mm": 9.153187824470832e-06,
+      "interpolated_gap_mm": -78.4058714131937,
+      "interpolated_tick": 80.9375,
+      "interpolated_success": false
+    },
+    {
+      "version": 4,
+      "slot": 1,
+      "action_deg": [
+        8,
+        7,
+        -22,
+        49
+      ],
+      "success": true,
+      "gap_mm": 99.83151125384346,
+      "worst_tick": 48,
+      "nearest_disk": 4,
+      "nearest_link": 2,
+      "tip_gap_at_worst_tick_mm": 125.2125300787213,
+      "min_tip_gap_mm": 104.84291245531188,
+      "error_mm": 4.431450067556251e-06,
+      "interpolated_gap_mm": 99.70198119913707,
+      "interpolated_tick": 48.46875,
+      "interpolated_success": true
+    },
+    {
+      "version": 5,
+      "slot": 1,
+      "action_deg": [
+        8,
+        7,
+        -22,
+        49
+      ],
+      "success": true,
+      "gap_mm": 99.83151125384346,
+      "worst_tick": 48,
+      "nearest_disk": 4,
+      "nearest_link": 2,
+      "tip_gap_at_worst_tick_mm": 125.2125300787213,
+      "min_tip_gap_mm": 104.84291245531188,
+      "error_mm": 4.431450067556251e-06,
+      "interpolated_gap_mm": 99.70198119913707,
+      "interpolated_tick": 48.46875,
+      "interpolated_success": true
+    },
+    {
+      "version": 6,
+      "slot": 1,
+      "action_deg": [
+        8,
+        7,
+        -22,
+        49
+      ],
+      "success": true,
+      "gap_mm": 99.83151125384346,
+      "worst_tick": 48,
+      "nearest_disk": 4,
+      "nearest_link": 2,
+      "tip_gap_at_worst_tick_mm": 125.2125300787213,
+      "min_tip_gap_mm": 104.84291245531188,
+      "error_mm": 4.431450067556251e-06,
+      "interpolated_gap_mm": 99.70198119913707,
+      "interpolated_tick": 48.46875,
+      "interpolated_success": true
+    }
+  ]
+}
